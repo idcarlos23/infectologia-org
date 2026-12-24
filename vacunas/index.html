@@ -1,8 +1,268 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="msvalidate.01" content="F8B049BC549B72CCA58F7FFD41A4A8A7" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KWE4NZ568F"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-KWE4NZ568F');</script>
+  <style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+:root{--bg:#FAFAFA;--white:#FFFFFF;--ink:#0F172A;--ink2:#334155;--muted:#5B6B80;--line:#E2E8F0;--line2:#CBD5E1;--acc:#0F766E;--acc-d:#115E59;--acc-soft:#F0FDFA;--acc-line:#99F6E4;--wa:#15803D;--wa-d:#166534;--amber-bg:#FFFBEB;--amber-line:#F59E0B;--amber-ink:#92400E;--gold:#B7791F;--maxw:1120px;--px:clamp(20px,5vw,48px);--serif:'Instrument Serif',Georgia,serif;--sans:'DM Sans',system-ui,-apple-system,sans-serif;--r:14px;--sec:clamp(72px,10vw,120px)}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}ul,ol{list-style:none}button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+.sec,[id]{scroll-margin-top:76px}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--px)}
+.ico{width:22px;height:22px;flex-shrink:0}.ico-wa{width:18px;height:18px;flex-shrink:0}
+/* ---------- cintillo unico (compatible con poner_aviso.py / quitar_aviso.py) ---------- */
+body>#aviso-cierre,body>#closure-notice,body>#aviso-vacunas{position:relative;background:var(--ink)!important;color:#F1F5F9!important;border:0!important;margin:0!important;padding:10px 48px 10px 20px!important;font:500 13.5px/1.45 var(--sans)!important;text-align:center!important;letter-spacing:.005em}
+body>#aviso-cierre::before,body>#aviso-vacunas::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#FBBF24;margin-right:9px;vertical-align:1px}
+body>#aviso-cierre~#aviso-vacunas{display:none!important}
+.cint-x{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:8px;color:#CBD5E1;font-size:20px;line-height:30px;text-align:center}.cint-x:hover{background:rgba(255,255,255,.1);color:#fff}
+.cint-off{display:none!important}
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.hdr-in{max-width:var(--maxw);margin:0 auto;padding:0 var(--px);height:68px;display:flex;align-items:center;gap:28px}
+.logo{font-family:var(--serif);font-size:23px;color:var(--ink);display:flex;align-items:center;gap:9px;white-space:nowrap;letter-spacing:-.01em}.logo i{width:36px;height:28px;background:url(/images/logo-icono-verde.png) center/contain no-repeat;display:inline-block;flex:none}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto}
+.nav>a,.dd>button{font-size:14.5px;font-weight:500;color:var(--ink2);padding:9px 12px;border-radius:8px;display:inline-flex;align-items:center;gap:4px;transition:color .2s,background .2s}
+.nav>a:hover,.dd>button:hover,.dd.open>button{color:var(--ink);background:#F1F5F9}
+.dd{position:relative}.dd>button svg{width:16px;height:16px;transition:transform .2s}.dd.open>button svg{transform:rotate(180deg)}
+.dd-menu{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%) translateY(-4px);width:320px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -12px rgba(15,23,42,.18);padding:8px;opacity:0;visibility:hidden;transition:opacity .18s,transform .18s,visibility .18s}
+.dd.open .dd-menu{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.dd-menu a{display:flex;gap:12px;padding:12px;border-radius:10px;align-items:flex-start}.dd-menu a:hover{background:var(--bg)}
+.dd-menu .ico{color:var(--acc);margin-top:2px}.dd-menu b{display:block;font-size:14.5px;font-weight:600;color:var(--ink)}.dd-menu small{display:block;font-size:13px;color:var(--muted);line-height:1.4}
+.hdr-r{display:flex;align-items:center;gap:10px}
+.lang{font-size:14px;font-weight:500;color:var(--muted);padding:8px 10px;border-radius:8px}.lang:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 26px;border-radius:10px;font-size:15px;font-weight:600;line-height:1.2;transition:background .2s,border-color .2s,color .2s,transform .2s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-p{background:var(--acc);color:#fff}.btn-p:hover{background:var(--acc-d)}
+.btn-wa{background:var(--wa);color:#fff}.btn-wa:hover{background:var(--wa-d)}
+.btn-o{background:#fff;color:var(--ink);border:1px solid var(--line2)}.btn-o:hover{border-color:var(--ink)}
+.btn-l{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}.btn-l:hover{border-color:#fff}
+.btn-sm{padding:10px 18px;font-size:14px;border-radius:9px}
+.burger{display:none;width:42px;height:42px;border-radius:10px;align-items:center;justify-content:center;color:var(--ink)}.burger:hover{background:#F1F5F9}
+.drawer{position:fixed;inset:0 0 0 auto;width:min(340px,88vw);background:#fff;z-index:210;transform:translateX(100%);transition:transform .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;padding:18px 22px 28px;overflow-y:auto;box-shadow:-20px 0 40px rgba(15,23,42,.15)}
+.drawer:not(.open){visibility:hidden;box-shadow:none}.drawer.open{transform:none}.shade{position:fixed;inset:0;background:rgba(15,23,42,.4);z-index:200;opacity:0;visibility:hidden;transition:opacity .3s}.shade.open{opacity:1;visibility:visible}
+.drawer-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.drawer-x{width:40px;height:40px;border-radius:10px;font-size:24px}
+.drawer a.dl{display:block;padding:14px 4px;font-size:17px;font-weight:500;border-bottom:1px solid var(--line)}
+.drawer .dsub{padding:6px 0 10px 14px;border-bottom:1px solid var(--line)}.drawer .dsub span{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:10px 0 4px}.drawer .dsub a{display:block;padding:9px 0;font-size:16px;color:var(--ink2)}
+.drawer .dsec{display:flex;gap:18px;padding:16px 4px;font-size:15px;color:var(--muted)}
+.drawer .btn{margin-top:14px;width:100%}
+/* ---------- tipografia y secciones ---------- */
+.sec{padding:var(--sec) 0;background:var(--bg)}.sec.w{background:var(--white)}.sec.tight{padding-top:calc(var(--sec)*.55)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,46px);line-height:1.1;letter-spacing:-.015em;color:var(--ink)}.h2 em,.h1 em{font-style:italic;color:var(--acc)}
+.head{max-width:720px;margin-bottom:clamp(40px,5vw,56px)}.head.c{margin-left:auto;margin-right:auto;text-align:center}
+.head p{margin-top:14px;font-size:17px;color:var(--muted)}
+.lead{font-size:17px;color:var(--ink2)}
+.center{text-align:center}.mt{margin-top:40px}.row{display:flex;gap:12px;flex-wrap:wrap}.row.c{justify-content:center}
+/* ---------- hero ---------- */
+.hero{background:var(--white)}
+.hero-in{max-width:var(--maxw);margin:0 auto;padding:clamp(28px,6vw,88px) var(--px) clamp(28px,5vw,72px);display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,64px);align-items:center}
+.h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5.6vw,64px);line-height:1.04;letter-spacing:-.02em}
+.hero-body{font-size:18px;color:var(--ink2);margin:20px 0 30px;max-width:520px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.hero-meta span{font-size:13.5px;font-weight:500;color:var(--ink2);background:var(--bg);border:1px solid var(--line);padding:6px 12px;border-radius:100px}
+.hero-img{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/4.3;background:#E2E8F0}.hero-img img{width:100%;height:100%;object-fit:cover}
+/* ---------- trust bar ---------- */
+.trust{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-in{max-width:var(--maxw);margin:0 auto;padding:22px var(--px);display:flex;align-items:center;gap:clamp(16px,3vw,36px)}
+.trust-k{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#94A3B8;white-space:nowrap}
+.marks{display:flex;align-items:center;flex-wrap:wrap;gap:8px clamp(14px,2.4vw,30px);flex:1}
+.mark{font-weight:700;font-size:15px;letter-spacing:.06em;color:#64748B;white-space:nowrap}.mark.long{letter-spacing:.01em;font-weight:600;font-size:14px}.mark .s{display:none}
+.rating{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:100px;background:var(--bg);white-space:nowrap;font-size:13.5px;color:var(--ink2)}
+.rating b{font-size:15px;color:var(--ink)}.rating .st{color:var(--gold);letter-spacing:1px;font-size:13px}
+/* ---------- tarjetas ---------- */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.sec.w .card{background:var(--bg)}
+a.card:hover,.card.hov:hover{border-color:var(--line2);box-shadow:0 12px 30px -16px rgba(15,23,42,.25);transform:translateY(-2px)}
+.ibox{width:46px;height:46px;border-radius:12px;background:var(--acc-soft);color:var(--acc);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.card h3{font-size:18px;font-weight:600;line-height:1.3;margin-bottom:6px;color:var(--ink)}.card p{font-size:15px;color:var(--muted)}
+.card .go{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:14px;font-weight:600;color:var(--acc)}.card .go svg{width:16px;height:16px}
+.quick{display:flex;gap:16px;align-items:center;padding:22px}.quick .ibox{margin:0}.quick h3{margin:0;font-size:17px}.quick p{font-size:14px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+/* sobre */
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,72px);align-items:center}
+.about-photo{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:#E2E8F0}.about-photo img{width:100%;height:100%;object-fit:cover}
+.about p{font-size:17px;color:var(--ink2);margin-top:14px}.about strong{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:32px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:20px 8px;text-align:left}.stat+.stat{border-left:1px solid var(--line);padding-left:20px}
+.stat b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1;color:var(--ink)}.stat span{font-size:13px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.tags span{font-size:13px;font-weight:500;padding:6px 12px;border-radius:8px;background:var(--bg);border:1px solid var(--line);color:var(--ink2)}
+.member{text-align:center;padding:30px 20px}.member b{display:block;font-size:22px;font-weight:700;letter-spacing:.08em;color:var(--ink)}.member span{display:block;font-size:14px;color:var(--muted);margin-top:6px}
+/* resenas */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.rev .st{color:var(--gold);letter-spacing:2px;font-size:15px}.rev q{display:block;margin:12px 0 18px;font-size:15.5px;line-height:1.6;color:var(--ink2);quotes:"\201C" "\201D";flex:1}
+.rev-who{display:flex;align-items:center;gap:12px;padding-top:16px;border-top:1px solid var(--line)}.rev-av{width:38px;height:38px;border-radius:50%;background:#E2E8F0;color:var(--ink2);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+.rev-who b{display:block;font-size:14.5px}.rev-who small{font-size:12.5px;color:var(--muted)}
+.revs.col .rev.more{display:none}
+.rev-hint{display:none}
+.rev-sum{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:-24px;margin-bottom:40px;color:var(--muted);font-size:15px}.rev-sum b{color:var(--ink);font-size:20px}.rev-sum .st{color:var(--gold);letter-spacing:2px}
+/* privacidad / pasos */
+.priv{border-top:3px solid var(--acc)}
+.steps{counter-reset:s}.step{position:relative}.num{width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+/* faq */
+.faq{max-width:780px;margin:0 auto}.faq details{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-size:17px;font-weight:600}.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;line-height:1;color:var(--acc);font-weight:400}.faq details[open] summary::after{content:"\2212"}.faq details p{padding:0 0 22px;color:var(--ink2);font-size:16px}
+/* b2b */
+.b2b{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.exec{background:var(--ink);color:#E2E8F0;border-radius:18px;padding:clamp(28px,4vw,44px);display:flex;flex-direction:column}
+.exec .ibox{background:rgba(255,255,255,.08);color:#5EEAD4}
+.exec h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,32px);line-height:1.15;color:#fff;margin-bottom:12px}
+.exec p{color:#CBD5E1;font-size:15.5px;flex:1}.exec ul{margin:18px 0 26px;display:grid;gap:8px}.exec li{font-size:14.5px;color:#E2E8F0;display:flex;gap:10px}.exec li::before{content:"";width:6px;height:6px;border-radius:50%;background:#5EEAD4;margin-top:9px;flex-shrink:0}
+/* cta final */
+.cta{background:var(--ink);border-radius:22px;padding:clamp(32px,5vw,60px);display:flex;align-items:center;gap:40px;color:#CBD5E1}
+.cta .h2{color:#fff}.cta .h2 em{color:#5EEAD4}.cta p{margin-top:12px;font-size:16px}.cta>div:first-child{flex:1}.cta .eyebrow{color:#5EEAD4}.cta .eyebrow i{background:#5EEAD4}
+/* precios */
+.price{text-align:center;position:relative}.price h3{font-size:17px}.amt{font-family:var(--serif);font-size:44px;line-height:1.1;color:var(--ink);margin-top:10px}.per{font-size:13.5px;color:var(--muted);margin-bottom:20px}
+.price.feat{border:2px solid var(--acc)}.badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--acc);color:#fff;font-size:12px;font-weight:600;padding:4px 12px;border-radius:100px;white-space:nowrap}
+.feat-list{text-align:left;margin:0 0 22px;display:grid;gap:9px}.feat-list li{font-size:14.5px;color:var(--ink2);display:flex;gap:10px}.feat-list li::before{content:"";width:16px;height:16px;flex-shrink:0;margin-top:3px;border-radius:50%;background:var(--acc-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230F766E' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/10px no-repeat}
+.price .btn{width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:40px}.chips span{font-size:13.5px;font-weight:500;padding:7px 14px;border-radius:100px;background:#fff;border:1px solid var(--line);color:var(--ink2)}
+/* vacunas / estudios */
+.vlist{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.vc{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.vc .ibox{width:40px;height:40px;margin:0;border-radius:10px}.vc .ibox .ico{width:20px;height:20px}
+.vc h4{font-size:16px;font-weight:600}.vc .vp{font-size:15px;font-weight:600;color:var(--acc);margin-top:2px}.vc .vd{font-size:14px;color:var(--muted);margin-top:4px}
+.vt{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.vt span{font-size:12px;font-weight:500;padding:3px 10px;border-radius:100px;background:var(--bg);border:1px solid var(--line);color:var(--ink2)}
+.vc a.map{display:inline-flex;align-items:center;gap:6px;margin-top:8px;font-size:14px;font-weight:600;color:var(--acc)}
+.note{font-size:13.5px;color:var(--muted);text-align:center;margin-top:24px}
+.inline-aviso{display:flex;gap:12px;align-items:flex-start;background:var(--amber-bg);border:1px solid #FDE68A;border-left:4px solid var(--amber-line);border-radius:12px;padding:16px 20px;margin:0 auto 36px;max-width:780px;color:var(--amber-ink);font-weight:500;font-size:15px}
+/* callout + tabs */
+.callout{display:flex;gap:18px;background:var(--amber-bg);border:1px solid #FDE68A;border-left:5px solid var(--amber-line);border-radius:14px;padding:clamp(20px,3vw,30px);margin-bottom:36px}
+.callout .ico{width:28px;height:28px;color:#D97706}.callout h3{font-size:18px;font-weight:700;color:#78350F;margin-bottom:8px}.callout p{font-size:15.5px;color:#7C2D12;line-height:1.65}.callout p+p{margin-top:8px}
+.callout .cchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.callout .cchips span{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:#78350F;background:#fff;border:1px solid #FDE68A;padding:6px 12px;border-radius:100px}.callout .cchips .ico{width:16px;height:16px}
+.tabs{display:inline-flex;background:#F1F5F9;border-radius:12px;padding:5px;gap:4px;margin-bottom:22px;max-width:100%}
+.tab{padding:12px 20px;border-radius:9px;font-size:15px;font-weight:600;color:var(--muted);text-align:left;line-height:1.25}.tab small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.tab[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(15,23,42,.12)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3.5vw,36px)}.panel[hidden]{display:none}
+.panel .sub{font-size:16px;color:var(--ink2);margin-bottom:26px}
+.tsteps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ts{position:relative;padding:20px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.ts .ibox{margin-bottom:14px}.ts .n{position:absolute;top:16px;right:16px;font-size:12px;font-weight:700;color:var(--muted)}
+.ts p{font-size:14.5px;color:var(--ink2);line-height:1.55}.ts strong{color:var(--ink)}
+.req{display:flex;align-items:center;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin-top:28px;padding:18px;border-radius:14px;background:#fff;border:1px solid var(--line);font-size:14.5px;color:var(--ink2)}.req strong{color:var(--ink)}
+/* blog / contacto */
+.blog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px)}
+.ci{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}.ci .ibox{width:40px;height:40px;margin:0}.ci .ico{width:19px;height:19px}.ci small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.ci div>span,.ci div>a{font-size:15.5px;color:var(--ink)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;border-radius:var(--r)}
+.huli iframe{width:100%;min-height:520px;border:0;border-radius:var(--r);background:#fff}
+/* paginas secundarias (hash) */
+.page{display:none}.page.active{display:block}
+.phead{background:var(--white);border-bottom:1px solid var(--line);padding:clamp(48px,7vw,88px) 0 clamp(40px,5vw,64px)}
+.phead p{margin-top:14px;font-size:18px;color:var(--muted);max-width:640px}
+.crumbs{font-size:13.5px;color:var(--muted);margin-bottom:18px}.crumbs a:hover{color:var(--acc)}
+.cover{width:100%;aspect-ratio:21/8;object-fit:cover;border-radius:18px;margin-bottom:clamp(40px,5vw,64px)}
+/* footer */
+.foot{background:var(--ink);color:#94A3B8;padding:72px 0 36px;font-size:14.5px}
+.foot-g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+.foot h4{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#E2E8F0;margin-bottom:16px}
+.foot a{color:#CBD5E1}.foot a:hover{color:#fff}.foot li{margin-bottom:10px}
+.foot .logo{color:#fff;margin-bottom:14px}.foot .logo i{background:#5EEAD4}
+.foot-b{margin-top:48px;padding-top:24px;border-top:1px solid #1E293B;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12.5px;line-height:1.7}
+.soc{display:flex;gap:10px;margin-top:18px}.soc a{width:38px;height:38px;border-radius:10px;border:1px solid #334155;display:flex;align-items:center;justify-content:center}.soc svg{width:18px;height:18px}
+/* flotantes */
+.wa-fab{position:fixed;right:20px;bottom:20px;z-index:90;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(21,128,61,.35)}.wa-fab svg{width:28px;height:28px}
+.sticky-cta{display:none;position:fixed;left:0;right:0;bottom:0;z-index:95;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}.sticky-cta.visible{display:block}.sticky-cta a{display:flex;width:100%}
+.sticky-cta.visible~.wa-fab{display:none}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.16,1,.3,1),transform .6s cubic-bezier(.16,1,.3,1)}.reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.reveal{opacity:1;transform:none;transition:none}}
+/* ---------- responsive ---------- */
+@media(max-width:1020px){.nav,.lang.top{display:none}.burger{display:flex}.hdr-r{margin-left:auto}.foot-g{grid-template-columns:1fr 1fr}.tsteps{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .hero-in{grid-template-columns:1fr}.hero-img{display:none}
+ .grid3,.blog,.photos{grid-template-columns:1fr 1fr}.about,.contact,.b2b{grid-template-columns:1fr}.about-photo{aspect-ratio:4/3.4;max-width:520px}
+ .cta{flex-direction:column;align-items:flex-start}
+ .trust-in{flex-direction:column;align-items:flex-start;gap:12px}
+}
+@media(max-width:720px){
+ .revs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 calc(var(--px)*-1);padding:4px var(--px) 12px;scrollbar-width:none}
+ .revs::-webkit-scrollbar{display:none}.revs .rev,.revs.col .rev.more{display:flex;flex:0 0 84%;scroll-snap-align:center}
+ .rev-more-btn{display:none!important}.rev-hint{display:block;text-align:center;font-size:13px;color:var(--muted);margin-top:10px}
+ .vlist{grid-template-columns:1fr}
+ .tabs{display:grid;grid-template-columns:1fr 1fr;width:100%}.tab{padding:11px 12px;font-size:14px}
+ .tsteps{grid-template-columns:1fr;gap:0}.ts{display:flex;gap:14px;background:none;border:0;border-left:2px solid var(--line);border-radius:0;padding:0 0 22px 20px;margin-left:22px}.ts:last-child{padding-bottom:0}
+ .ts .ibox{margin:0 0 0 -44px;width:46px;height:46px;flex-shrink:0;border:4px solid #fff;box-sizing:content-box;margin-left:-45px}.ts .n{display:none}
+ .callout{flex-direction:column;gap:10px}
+}
+@media(max-width:560px){
+ :root{--sec:72px}
+ body>#aviso-cierre,body>#closure-notice,body>#aviso-vacunas{font-size:12.5px!important;padding:8px 40px 8px 14px!important;line-height:1.4!important}
+ .hdr-in{height:58px;gap:10px}.hero-in{padding-top:20px;padding-bottom:22px}.eyebrow{margin-bottom:10px;font-size:11.5px}.logo{font-size:20px}.hdr-r .btn-sm{padding:9px 13px;font-size:13.5px}
+ .h1{font-size:34px}.hero-body{font-size:16px;line-height:1.5;margin:12px 0 18px}.hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero-btns .btn{padding:14px 10px;font-size:15px}
+ .hero-meta{margin-top:14px}.hero-meta span{font-size:12.5px;padding:5px 10px}
+ .trust-in{padding:12px var(--px);gap:8px}.trust-k{display:none}
+ .marks{gap:6px 14px}.mark{font-size:13px}.mark.long{font-size:12.5px}.mark .l{display:none}.mark .s{display:inline}
+ .rating{padding:6px 12px;font-size:12.5px}
+ .grid3,.grid2,.blog,.grid4{grid-template-columns:1fr}
+ .grid3>.card:not(.price):not(.step):not(.quick),.grid2>.card,.blog>.card{display:grid;grid-template-columns:46px 1fr;column-gap:16px;padding:20px}.grid3>.card:not(.price):not(.step):not(.quick) .ibox,.grid2>.card .ibox,.blog>.card .ibox{margin:0;grid-row:span 3}
+ .grid4>.card.priv{padding:22px}.photos{grid-template-columns:1fr 1fr}.photos img:nth-child(3){display:none}
+ .quickg{grid-template-columns:1fr 1fr!important;gap:12px}.quick{flex-direction:column;align-items:flex-start;padding:18px;gap:12px}.quick h3{font-size:16px}
+ .stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0;padding-left:8px}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+ .foot-g{grid-template-columns:1fr}.cover{aspect-ratio:16/9}
+ .btn{white-space:normal;text-align:center}
+}
+
+/* ---- /prep/ ---- */
+.hero-meta span.ok{display:inline-flex;align-items:center;gap:6px}.hero-meta span.ok svg{width:15px;height:15px;color:var(--acc)}
+.stats.s3{grid-template-columns:repeat(3,1fr);max-width:760px}.stats.s3 .stat span{display:block;line-height:1.45;margin-top:4px}
+.tag2{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);background:var(--acc-soft);border:1px solid var(--acc-line);padding:4px 10px;border-radius:100px;margin-bottom:14px}
+.whobox{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:clamp(24px,4vw,40px)}
+.whobox .feat-list{grid-template-columns:1fr 1fr;gap:14px 28px;margin:0}.whobox .feat-list li{font-size:16px}
+.ptable{max-width:780px;margin:0 auto;background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.ptable .r{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 26px;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink2)}
+.ptable .r:last-child{border-bottom:0}.ptable .r b{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--ink);white-space:nowrap;line-height:1.1}
+.ptable .r b.sm{font-family:var(--sans);font-size:15px;font-weight:600;color:var(--acc)}
+.free{max-width:780px;margin:22px auto 0;padding:18px 22px;border-radius:14px;background:var(--acc-soft);border:1px solid var(--acc-line);color:var(--ink2);font-size:15.5px}.free strong{color:var(--ink)}
+.callout a{text-decoration:underline;font-weight:600}
+.optimg{height:auto;width:calc(100% + 56px);max-width:none;margin:-28px -28px 20px;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r) var(--r) 0 0;background:#F0FDFA;border-bottom:1px solid var(--line)}
+.whyg{display:grid;grid-template-columns:.8fr 1.2fr;gap:18px;align-items:stretch}.whyimg{border-radius:18px;overflow:hidden;background:#E2E8F0}.whyimg img{width:100%;height:100%;object-fit:cover}
+.exec.ep{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);align-items:center;max-width:none}.exec.ep .eptxt{display:flex;flex-direction:column}.epimg{height:auto;width:100%;border-radius:14px;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:860px){.whyg{grid-template-columns:1fr}.whyimg{aspect-ratio:4/3}.exec.ep{grid-template-columns:1fr}.epimg{order:-1}}
+@media(max-width:560px){.optimg{width:calc(100% + 44px);margin:-22px -22px 18px}.grid3>.card.opt{display:block!important;padding:22px}.whobox .feat-list{grid-template-columns:1fr}.stats.s3{grid-template-columns:1fr 1fr 1fr}.stats.s3 .stat{padding:16px 6px}.stats.s3 .stat+.stat{border-left:1px solid var(--line);padding-left:12px;border-top:0}.stats.s3 .stat b{font-size:28px}.ptable .r{padding:16px 18px;font-size:15px}.ptable .r b{font-size:22px}}
+
+/* ---- /vacunas/ ---- */
+.vx-hero .hero-img{aspect-ratio:1/1;background:#F0FDFA}
+.vfil{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.vfil button{font:600 14px var(--sans);padding:9px 16px;border-radius:100px;border:1px solid var(--line2);background:#fff;color:var(--ink2);cursor:pointer}
+.vfil button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.vxg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vx{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.vx[hidden]{display:none}
+.vx-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.vx-top .ibox{width:40px;height:40px;margin:0;border-radius:10px}.vx-top .ibox .ico{width:20px;height:20px}
+.vx-tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:100px;background:var(--acc-soft);color:var(--acc);border:1px solid var(--acc-line);text-align:right}
+.vx h3{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.15;color:var(--ink)}
+.vx-pro{font-size:14.5px;color:var(--muted);margin-top:6px;flex:1}
+.vx-price{font-size:20px;font-weight:700;color:var(--ink);margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}.vx-price small{font-size:13px;font-weight:500;color:var(--muted)}
+.vx-dose{font-size:14px;color:var(--ink2);margin-top:2px}
+.vx-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;padding:11px 14px;border-radius:10px;font-weight:600;font-size:14.5px;border:1px solid var(--line2);color:var(--ink)}
+.vx-btn:hover{border-color:#15803D;color:#15803D}
+.vx-more{margin-top:22px;text-align:center;color:var(--muted);font-size:15px}.vx-more a{color:var(--acc);font-weight:600}
+.trav{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center}
+.trav img{width:100%;height:auto;border-radius:16px;aspect-ratio:16/9;object-fit:cover}
+.trav p{color:var(--ink2);font-size:16.5px;margin-top:12px}
+.placebox{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:960px){.vxg{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.vx-hero .hero-img{display:none}.trav{grid-template-columns:1fr}.trav img{order:-1}.placebox{grid-template-columns:1fr}}
+@media(max-width:600px){.vxg{grid-template-columns:1fr}.vfil{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.vfil button{white-space:nowrap}}
+</style>
 <title>Vacunas en Ciudad Juárez | Precios 2026 — Dr. Carlos Gómez Ponce, Infectólogo</title>
 <meta name="description" content="Catálogo y precios de vacunas en Ciudad Juárez: VPH Gardasil 9, herpes zóster Shingrix, neumococo, hepatitis A y B, fiebre amarilla y más. Aplicadas por infectólogo, niños y adultos. Precios por dosis con aplicación incluida.">
 <meta name="keywords" content="vacunas ciudad juarez, vacuna vph ciudad juarez, gardasil 9 juarez, shingrix juarez, herpes zoster vacuna juarez, fiebre amarilla juarez, neumococo, vacunas para viajeros juarez, infectologo vacunas">
@@ -14,131 +274,180 @@
 <meta property="og:url" content="https://www.infectologia.org/vacunas/">
 <meta property="og:image" content="https://www.infectologia.org/img/dr-gomez-ponce.jpg">
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" sizes="32x32" href="https://www.infectologia.org/favicon-32.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#0b1220;--bg-el:#111c30;--border:rgba(255,255,255,.09);--text:#eef2f8;--text-s:#b9c4d4;--text-d:#8593a8;--navy:#0f4c81;--gold:#c9a227;--coral:#ff6b5e}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'DM Sans',-apple-system,Segoe UI,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.topbar{position:sticky;top:0;z-index:100;background:rgba(11,18,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
-.topbar-inner{max-width:1180px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo-mark{font-weight:700;letter-spacing:-.3px;display:flex;align-items:center;gap:8px;font-size:15px}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--coral);display:inline-block}
-.nav-links{display:flex;gap:22px;font-size:14px;color:var(--text-s)}
-.nav-links a:hover{color:#fff}
-.nav-cta{background:var(--coral);color:#0b1220;font-weight:600;font-size:13.5px;padding:9px 16px;border-radius:8px;white-space:nowrap}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-.hero{padding:66px 0 34px;border-bottom:1px solid var(--border)}
-.label{font-size:11px;letter-spacing:2.2px;text-transform:uppercase;color:var(--gold);font-weight:600}
-h1{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(34px,5.4vw,54px);line-height:1.08;font-weight:400;margin:14px 0 16px;letter-spacing:-.5px}
-h1 em{color:var(--coral);font-style:italic}
-.lede{color:var(--text-s);font-size:16.5px;max-width:720px}
-.badges{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
-.badge{font-size:12.5px;padding:6px 13px;border-radius:100px;background:rgba(255,255,255,.05);border:1px solid var(--border);color:var(--text-s)}
-h2{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(26px,3.6vw,36px);font-weight:400;letter-spacing:-.3px}
-h2 em{color:var(--coral);font-style:italic}
-section{padding:52px 0}
-.section-head{margin-bottom:26px}
-.section-head p{color:var(--text-d);font-size:14.5px;margin-top:8px;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:15px}
-.card{background:var(--bg-el);border:1px solid var(--border);border-radius:13px;padding:19px;transition:.22s}
-.card:hover{border-color:rgba(255,107,94,.4);transform:translateY(-2px)}
-.card h3{font-size:15.5px;font-weight:600;margin-bottom:5px;line-height:1.3}
-.card .price{color:var(--gold);font-weight:700;font-size:16px;margin:8px 0 5px}
-.card .det{font-size:12.8px;color:var(--text-d);line-height:1.5}
-.card .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:100px;background:rgba(255,107,94,.1);border:1px solid rgba(255,107,94,.22);color:#ff9b91;margin-top:10px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px}
-.step{background:var(--bg-el);border:1px solid var(--border);border-radius:13px;padding:19px;position:relative}
-.step .n{font-family:'Instrument Serif',serif;font-size:30px;color:var(--coral);line-height:1}
-.step h4{font-size:14.5px;margin:7px 0 5px;font-weight:600}
-.step p{font-size:13px;color:var(--text-d);line-height:1.55}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th{text-align:left;padding:11px 12px;background:rgba(255,255,255,.045);color:var(--text-s);font-size:12px;letter-spacing:.6px;text-transform:uppercase;font-weight:600}
-td{padding:11px 12px;border-top:1px solid var(--border);color:var(--text-s)}
-td.mx{color:var(--gold);font-weight:700;white-space:nowrap}
-td.us{color:var(--text-d);white-space:nowrap}
-.tbl-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:13px;background:var(--bg-el)}
-.note{background:var(--bg-el);border:1px solid var(--border);border-left:3px solid var(--coral);border-radius:0 12px 12px 0;padding:18px 20px;margin-top:18px}
-.note h4{font-size:14.5px;margin-bottom:7px}
-.note p,.note li{font-size:13.4px;color:var(--text-s);line-height:1.65}
-.note ul{margin:6px 0 0 17px}
-.cta{text-align:center;padding:52px 22px;background:var(--bg-el);border:1px solid var(--border);border-radius:16px;margin:26px 0}
-.btn{display:inline-block;background:var(--coral);color:#0b1220;font-weight:700;padding:14px 30px;border-radius:10px;font-size:15px;margin-top:16px}
-.btn.alt{background:transparent;border:1px solid var(--border);color:var(--text);margin-left:8px}
-.btnrow{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
-.bookbtn{display:inline-block;background:var(--coral);color:#0b1220;font-weight:700;font-size:12.6px;padding:9px 13px;border-radius:8px;line-height:1.2;transition:.18s}
-.bookbtn:hover{filter:brightness(1.08)}
-.bookbtn.sm{font-size:12px;padding:7px 11px;margin:2px 4px 2px 0}
-.faq{border-top:1px solid var(--border);padding:17px 0}
-.faq h4{font-size:15px;margin-bottom:6px}
-.faq p{font-size:13.8px;color:var(--text-d)}
-footer{border-top:1px solid var(--border);padding:28px 0;color:var(--text-d);font-size:12.6px;margin-top:34px}
-.wa-fab{position:fixed;right:18px;bottom:18px;width:54px;height:54px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;z-index:120;box-shadow:0 8px 22px rgba(0,0,0,.35)}
-.wa-fab svg{width:29px;height:29px;fill:#fff}
-@media(max-width:820px){.nav-links{display:none}.hero{padding:40px 0 26px}section{padding:38px 0}}
-.logo-mark .dot{width:34px;height:27px;border-radius:0;background:url(/images/logo-icono-new.png) center/contain no-repeat;flex:none;display:inline-block}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalBusiness", "name": "Vacunación — Dr. Carlos Gómez Ponce, Infectólogo", "url": "https://www.infectologia.org/vacunas/", "telephone": "+52-656-690-7705", "medicalSpecialty": "Infectious", "address": {"@type": "PostalAddress", "streetAddress": "Av. Francisco Villarreal Torres 2050, Plaza Sendero", "addressLocality": "Ciudad Juárez", "addressRegion": "Chihuahua", "addressCountry": "MX"}, "priceRange": "$$"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Necesito cita para vacunarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Por ahora las vacunas se aplican con cita en el horario de consulta del doctor, de lunes a viernes de 3 a 5 pm. La cita se agenda cuando ya está pagada la vacuna."}}, {"@type": "Question", "name": "¿Por qué se paga antes?", "acceptedAnswer": {"@type": "Answer", "text": "Las vacunas se surten sobre pedido para garantizar la cadena de frío y que no se pierdan dosis. Primero confirmamos que haya, después se paga el total y con eso se solicita tu vacuna."}}, {"@type": "Question", "name": "¿El precio incluye la aplicación?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Todos los precios son por dosis e incluyen la aplicación y el registro en tu cartilla."}}, {"@type": "Question", "name": "¿Atienden niños y adultos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. El Dr. Gómez Ponce es pediatra infectólogo y atiende ambos grupos."}}, {"@type": "Question", "name": "¿Puedo pagar con tarjeta?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Te mandamos una liga de pago segura por WhatsApp. También puedes pagar por transferencia."}}, {"@type": "Question", "name": "¿Aplican la BCG del recién nacido?", "acceptedAnswer": {"@type": "Answer", "text": "No. La BCG solo se aplica en el sector público (centros de salud e IMSS). La Hepatitis B del recién nacido sí la aplicamos aquí."}}]}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-KWE4NZ568F"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-KWE4NZ568F');
-function trackEvent(n,l){try{gtag('event',n,{event_label:l})}catch(e){}}</script>
 </head>
-<body><div id="aviso-vacunas" style="background:#fff4d6;border-bottom:2px solid #e0a800;color:#5a4300;text-align:center;padding:12px 16px;font:600 15px/1.4 system-ui,sans-serif">Las vacunas son sobre pedido y se aplican con cita en el horario de consulta (lunes a viernes, 3 a 5 pm). Primero confirmamos disponibilidad, después se paga el total y se agenda la cita.</div>
-<nav class="topbar"><div class="topbar-inner"><a href="https://www.infectologia.org" class="logo-mark"><span class="dot"></span>infectologia.org</a><div class="nav-links"><a href="https://www.infectologia.org/">Inicio</a><a href="https://www.infectologia.org/#sobre">Sobre el Dr.</a><a href="/vacunas/">Vacunas</a><a href="/vih/">VIH</a><a href="https://www.infectologia.org/#contacto">Contacto</a></div><div style="display:flex;align-items:center;gap:13px"><a href="/en/vaccines/" style="font-size:13px;color:var(--text-d)">English</a><a href="https://app.hulivida.com/citas/carlos-augusto-gomez-ponce" target="_blank" class="nav-cta" onclick="trackEvent('booking_click','vacunas-nav')">Agendar cita</a></div></div></nav>
-
-<div class="wrap">
-<header class="hero">
-  <span class="label">Centro de vacunación</span>
-  <h1>Vacunas en <em>Ciudad Juárez</em></h1>
-  <p class="lede">Catálogo completo para niños y adultos, aplicado bajo la supervisión de un médico infectólogo. Cadena de frío certificada, producto original de laboratorio y registro en tu cartilla. Todos los precios son por dosis e incluyen la aplicación.</p>
-  <div class="badges"><span class="badge">Niños y adultos</span><span class="badge">Con cita, L-V 3 a 5 pm</span><span class="badge">Efectivo o tarjeta</span><span class="badge">Vacunas para viajeros</span><span class="badge">Aplicación incluida</span></div>
-</header>
-
-<section>
-  <div class="section-head"><h2>Catálogo y <em>precios</em></h2>
-  <p>Precios en pesos mexicanos, por dosis, con la aplicación incluida. Actualizados a diciembre de 2026.</p></div>
-  <div class="grid"><div class="card"><h3>Hepatitis A</h3><div class="price">Niño $1,500 · Adulto $1,700</div><div class="det">2 dosis</div><div class="det" style="margin-top:6px">Hepatitis A</div><span class="tag">Niños y adultos</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Hepatitis%20A" onclick="trackEvent('vaccine_whatsapp','hep-a')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Hepatitis B</h3><div class="price">Niño $1,250 · Adulto $1,300</div><div class="det">Niños 3 dosis · Adultos 2 dosis</div><div class="det" style="margin-top:6px">Hepatitis B</div><span class="tag">Niños y adultos</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Hepatitis%20B" onclick="trackEvent('vaccine_whatsapp','hep-b')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Neumococo (Prevenar 20)</h3><div class="price">$2,200</div><div class="det">4 dosis</div><div class="det" style="margin-top:6px">Neumonía, meningitis y otras infecciones por neumococo</div><span class="tag">Niños y adultos mayores</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Neumococo%20%28Prevenar%2020%29" onclick="trackEvent('vaccine_whatsapp','neumococo')">Pedir por WhatsApp</a></div></div><div class="card"><h3>VPH (Gardasil 9)</h3><div class="price">$4,300</div><div class="det">9 a 14 años: 2 dosis · 15 años o más: 3 dosis</div><div class="det" style="margin-top:6px">Virus del Papiloma Humano: cáncer de cuello uterino, cáncer orofaríngeo y verrugas genitales</div><span class="tag">Adolescentes y adultos jóvenes</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20VPH%20%28Gardasil%209%29" onclick="trackEvent('vaccine_whatsapp','vph')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Tdap</h3><div class="price">$1,300</div><div class="det">4 dosis</div><div class="det" style="margin-top:6px">Tétanos, difteria y tosferina</div><span class="tag">Todas las edades</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Tdap" onclick="trackEvent('vaccine_whatsapp','tdap')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Triple Viral (SRP)</h3><div class="price">$1,200</div><div class="det">2 dosis</div><div class="det" style="margin-top:6px">Sarampión, rubéola y parotiditis</div><span class="tag">Niños</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Triple%20Viral%20%28SRP%29" onclick="trackEvent('vaccine_whatsapp','srp')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Tetravalente Viral</h3><div class="price">$2,700</div><div class="det">2 dosis</div><div class="det" style="margin-top:6px">Sarampión, rubéola, parotiditis y varicela</div><span class="tag">Niños</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Tetravalente%20Viral" onclick="trackEvent('vaccine_whatsapp','tetraviral')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Varicela</h3><div class="price">$1,800</div><div class="det">2 dosis</div><div class="det" style="margin-top:6px">Varicela</div><span class="tag">Niños</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Varicela" onclick="trackEvent('vaccine_whatsapp','varicela')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Herpes Zóster (Shingrix)</h3><div class="price">$3,900</div><div class="det">2 dosis · desde los 50 años</div><div class="det" style="margin-top:6px">Herpes zóster o culebrilla, y neuralgia posherpética</div><span class="tag">Adultos 50+</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Herpes%20Z%C3%B3ster%20%28Shingrix%29" onclick="trackEvent('vaccine_whatsapp','zoster')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Meningococo (Menactra)</h3><div class="price">$3,300</div><div class="det">2 dosis</div><div class="det" style="margin-top:6px">Meningitis meningocócica</div><span class="tag">Adolescentes y adultos</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Meningococo%20%28Menactra%29" onclick="trackEvent('vaccine_whatsapp','meningococo')">Pedir por WhatsApp</a></div></div><div class="card"><h3>VSR — embarazadas y adultos mayores</h3><div class="price">$4,900</div><div class="det">1 dosis</div><div class="det" style="margin-top:6px">Virus Sincicial Respiratorio</div><span class="tag">Embarazo y adultos mayores</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20VSR%20%E2%80%94%20embarazadas%20y%20adultos%20mayores" onclick="trackEvent('vaccine_whatsapp','vsro')">Pedir por WhatsApp</a></div></div><div class="card"><h3>VSR — recién nacidos (nirsevimab)</h3><div class="price">$11,500</div><div class="det">1 dosis</div><div class="det" style="margin-top:6px">Virus Sincicial Respiratorio</div><span class="tag">Recién nacidos</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20VSR%20%E2%80%94%20reci%C3%A9n%20nacidos%20%28nirsevimab%29" onclick="trackEvent('vaccine_whatsapp','vsr-rn')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Fiebre Tifoidea</h3><div class="price">$1,500</div><div class="det">1 dosis</div><div class="det" style="margin-top:6px">Fiebre tifoidea</div><span class="tag">Viajeros</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Fiebre%20Tifoidea" onclick="trackEvent('vaccine_whatsapp','tifoidea')">Pedir por WhatsApp</a></div></div><div class="card"><h3>Fiebre Amarilla (Stamaril)</h3><div class="price">$3,200</div><div class="det">1 dosis</div><div class="det" style="margin-top:6px">Fiebre amarilla</div><span class="tag">Viajeros</span><div class="btnrow"><a class="bookbtn" target="_blank" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Fiebre%20Amarilla%20%28Stamaril%29" onclick="trackEvent('vaccine_whatsapp','fiebre-amarilla')">Pedir por WhatsApp</a></div></div></div>
-  <div class="note"><h4>¿No encuentras la vacuna que buscas?</h4>
-  <p>Manejamos otras vacunas bajo pedido. Escríbenos por WhatsApp o llama al 656-690-7705 y confirmamos disponibilidad y precio.</p></div>
-</section>
-
-<section>
-  <div class="section-head"><h2>Cómo <em>funciona</em></h2>
-  <p>Las vacunas se surten sobre pedido para garantizar la cadena de frío y se aplican con cita en el horario de consulta del doctor.</p></div>
-  <div class="steps">
-    <div class="step"><div class="n">1</div><h4>Nos escribes</h4><p>Por WhatsApp nos dices qué vacuna necesitas, para quién y su fecha de nacimiento. Te damos precio y esquema.</p></div>
-    <div class="step"><div class="n">2</div><h4>Confirmamos disponibilidad</h4><p>Revisamos con el proveedor que tu vacuna esté disponible y te avisamos por el chat.</p></div>
-    <div class="step"><div class="n">3</div><h4>Pagas el total</h4><p>Con tarjeta (te mandamos una liga de pago segura) o por transferencia. Con el pago solicitamos tu vacuna.</p></div>
-    <div class="step"><div class="n">4</div><h4>Agendamos tu cita</h4><p>A partir del segundo día hábil después del pago, de lunes a viernes de 3 a 5 pm. El día de la aplicación ya no debes nada.</p></div>
-  </div>
-  <div class="note"><h4>Horario y lugar de aplicación</h4>
-  <p>Consultorio B, Centro Médico de Especialidades, Unidad Sendero — Av. Francisco Villarreal Torres 2050, Plaza Sendero.</p>
-  <ul><li>Lunes a viernes: 3:00 PM a 5:00 PM, con cita</li></ul>
-  <p style="margin-top:8px"><strong>Por ahora las vacunas se aplican en el horario de consulta del doctor.</strong> Escríbenos por WhatsApp para confirmar disponibilidad y agendar.</p></div>
-</section>
-
-<section>
-  <div class="section-head"><h2>Vacunas para <em>viajeros</em></h2></div>
-  <div class="note"><h4>Fiebre amarilla y fiebre tifoidea</h4>
-  <p>La vacuna de fiebre amarilla (Stamaril) se surte por pieza y requiere cita previa: confírmanos con anticipación cuántas dosis necesitas. Debe aplicarse <strong>al menos 10 días antes</strong> de tu viaje, porque la protección inicia a partir del día 10 y después dura muchos años. Si viajas a Sudamérica o África, revisa si tu destino exige el certificado internacional de vacunación.</p></div>
-</section>
-
-<section>
-  <div class="section-head"><h2>Preguntas <em>frecuentes</em></h2></div>
-  <div class="faq"><h4>¿Necesito cita para vacunarme?</h4><p>Sí. Por ahora las vacunas se aplican con cita en el horario de consulta del doctor, de lunes a viernes de 3 a 5 pm. La cita se agenda cuando ya está pagada la vacuna.</p></div><div class="faq"><h4>¿Por qué se paga antes?</h4><p>Las vacunas se surten sobre pedido para garantizar la cadena de frío y que no se pierdan dosis. Primero confirmamos que haya, después se paga el total y con eso se solicita tu vacuna.</p></div><div class="faq"><h4>¿El precio incluye la aplicación?</h4><p>Sí. Todos los precios son por dosis e incluyen la aplicación y el registro en tu cartilla.</p></div><div class="faq"><h4>¿Atienden niños y adultos?</h4><p>Sí. El Dr. Gómez Ponce es pediatra infectólogo y atiende ambos grupos.</p></div><div class="faq"><h4>¿Puedo pagar con tarjeta?</h4><p>Sí. Te mandamos una liga de pago segura por WhatsApp. También puedes pagar por transferencia.</p></div><div class="faq"><h4>¿Aplican la BCG del recién nacido?</h4><p>No. La BCG solo se aplica en el sector público (centros de salud e IMSS). La Hepatitis B del recién nacido sí la aplicamos aquí.</p></div>
-</section>
-
-<div class="cta">
-  <span class="label">Agenda tu vacuna</span>
-  <h2 style="margin-top:10px">Escríbenos y te <em>confirmamos</em> hoy mismo</h2>
-  <p style="color:var(--text-d);font-size:14.5px;margin-top:10px">Atención por WhatsApp todos los días. Te respondemos con precio, esquema y disponibilidad.</p>
-  <div><a href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20vacunas" target="_blank" class="btn" onclick="trackEvent('whatsapp_click','vacunas-cta')">Escribir por WhatsApp</a>
-  <a href="tel:+526566907705" class="btn alt" onclick="trackEvent('phone_click','vacunas-cta')">Llamar 656-690-7705</a></div>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg><header class="hdr"><div class="hdr-in">
+<a href="/" class="logo" aria-label="infectologia.org, inicio"><i></i>infectologia.org</a>
+<nav class="nav" aria-label="Principal">
+<a href="/#consulta">Consulta</a>
+<a href="/#vih">VIH y ETS</a>
+<a href="/#vacunas">Vacunas</a>
+<div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Servicios especiales <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="dd-menu" role="menu">
+<a href="/empresas/" role="menuitem"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/></svg><span><b>Empresas / Maquiladoras</b><small>Consejería mensual en enfermedades infecciosas</small></span></a>
+<a href="/interconsultas/" role="menuitem"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M10 21v-5h4v5M12 8v4M10 10h4"/></svg><span><b>Hospitalario</b><small>Interconsulta de Infectología en hospital</small></span></a>
+</div></div>
+<a href="/#sobre">Sobre el Dr.</a>
+</nav>
+<div class="hdr-r"><a href="/en/vaccines/" class="lang top" hreflang="en">English</a><a href="https://app.hulivida.com/citas/carlos-augusto-gomez-ponce" target="_blank" rel="noopener" class="btn btn-p btn-sm" onclick="trackEvent('booking_click','nav')">Agendar cita</a>
+<button class="burger" type="button" aria-label="Abrir menú" aria-controls="drawer" aria-expanded="false" onclick="toggleMobileNav()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+</div></header>
+<div class="shade" id="mobileOverlay" onclick="toggleMobileNav()"></div>
+<aside class="drawer" id="drawer" aria-label="Menú">
+<div class="drawer-top"><a href="/" class="logo"><i></i>infectologia.org</a><button class="drawer-x" type="button" aria-label="Cerrar menú" onclick="toggleMobileNav()">&times;</button></div>
+<a class="dl" href="/#inicio" onclick="toggleMobileNav()">Inicio</a>
+<a class="dl" href="/#consulta" onclick="toggleMobileNav()">Consulta</a>
+<a class="dl" href="/#vih" onclick="toggleMobileNav()">VIH y ETS</a>
+<a class="dl" href="/#vacunas" onclick="toggleMobileNav()">Vacunas</a>
+<div class="dsub"><span>Servicios especiales</span><a href="/empresas/">Empresas / Maquiladoras</a><a href="/interconsultas/">Hospitalario</a></div>
+<a class="dl" href="/#sobre" onclick="toggleMobileNav()">Sobre el Dr.</a>
+<div class="dsec"><a href="/#blog" onclick="toggleMobileNav()">Blog</a><a href="/#contacto" onclick="toggleMobileNav()">Contacto</a><a href="/en/vaccines/" hreflang="en">English</a></div>
+<a href="https://app.hulivida.com/citas/carlos-augusto-gomez-ponce" target="_blank" rel="noopener" class="btn btn-p">Agendar cita</a>
+<a href="https://wa.me/526563720554?text=Hola%20Dr.%20Carlos%20G%C3%B3mez%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita" target="_blank" rel="noopener" class="btn btn-wa" style="margin-top:10px"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+</aside>
+<main>
+<section class="hero vx-hero"><div class="hero-in">
+<div>
+<div class="crumbs"><a href="/">Inicio</a> / Vacunas</div>
+<div class="eyebrow"><i></i>Centro de vacunación · Ciudad Juárez</div>
+<h1 class="h1">Vacunas en <em>Ciudad Juárez</em></h1>
+<p class="hero-body">Catálogo completo para niños y adultos, aplicado bajo la supervisión de un médico infectólogo. Cadena de frío certificada, producto original de laboratorio y registro en tu cartilla. Todos los precios son por dosis e incluyen la aplicación.</p>
+<div class="hero-btns"><a class="btn btn-p" href="#catalogo">Ver precios</a><a class="btn btn-wa" href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20vacunas" target="_blank" rel="noopener" onclick="trackEvent('vaccine_whatsapp','hero')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></div>
+<div class="hero-meta"><span class="ok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>Niños y adultos</span><span class="ok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>Con cita, L-V 3 a 5 pm</span><span class="ok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>Efectivo o tarjeta</span><span class="ok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>Aplicación incluida</span></div>
 </div>
+<div class="hero-img"><img src="/images/vacunas/vacunas-hero.webp" alt="Ilustración de vacunas y cadena de frío" width="900" height="900" fetchpriority="high"></div>
 </div>
-<footer><div class="wrap">© 2026 Dr. Carlos Gómez Ponce · Infectología · Adultos y niños · Ciudad Juárez<br>CP. 7238054 · CE. 9507713 · CSE. 10407013 · COFEPRIS: 2408022002A00066<br>Centro Médico de Especialidades, Unidad Sendero · Av. Francisco Villarreal Torres 2050, Plaza Sendero · Tel. 656-690-7705</div></footer>
-<a href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20vacunas" target="_blank" class="wa-fab" onclick="trackEvent('whatsapp_click','vacunas')" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.4-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg></a>
+<div class="wrap" style="padding-bottom:clamp(28px,5vw,56px)"><div class="stats s3" style="margin-top:0">
+<div class="stat"><b>14</b><span>vacunas para niños, adultos y viajeros</span></div>
+<div class="stat"><b>0</b><span>costo extra por aplicarla: ya va en el precio</span></div>
+<div class="stat"><b>2</b><span>días hábiles después del pago para tu cita</span></div>
+</div></div>
+</section>
+
+<section class="sec w" id="catalogo"><div class="wrap">
+<div class="head reveal"><div class="eyebrow"><i></i>Catálogo</div><h2 class="h2">Catálogo y <em>precios</em></h2><p>Precios en pesos mexicanos, por dosis, con la aplicación incluida. Actualizados a diciembre de 2026.</p></div>
+<div class="vfil" role="group" aria-label="Filtrar vacunas"><button type="button" class="on" data-f="all">Todas</button><button type="button" data-f="n">Niños</button><button type="button" data-f="a">Adultos</button><button type="button" data-f="e">Embarazo</button><button type="button" data-f="v">Viajeros</button></div>
+<div class="vxg">
+<article class="vx reveal" data-c="n a"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Niños y adultos</span></div>
+<h3>Hepatitis A</h3><p class="vx-pro"></p><div class="vx-price">Niño $1,500 · Adulto $1,700</div><div class="vx-dose">2 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Hepatitis%20A" onclick="trackEvent('vaccine_whatsapp','hep-a')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n a"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Niños y adultos</span></div>
+<h3>Hepatitis B</h3><p class="vx-pro"></p><div class="vx-price">Niño $1,250 · Adulto $1,300</div><div class="vx-dose">Niños 3 dosis · Adultos 2 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Hepatitis%20B" onclick="trackEvent('vaccine_whatsapp','hep-b')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n a"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Niños y adultos mayores</span></div>
+<h3>Neumococo (Prevenar 20)</h3><p class="vx-pro">Neumonía, meningitis y otras infecciones por neumococo</p><div class="vx-price">$2,200 <small>por dosis</small></div><div class="vx-dose">4 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Neumococo%20%28Prevenar%2020%29" onclick="trackEvent('vaccine_whatsapp','neumococo')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n a"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><span class="vx-tag">Adolescentes y adultos jóvenes</span></div>
+<h3>VPH (Gardasil 9)</h3><p class="vx-pro">Virus del Papiloma Humano: cáncer de cuello uterino, cáncer orofaríngeo y verrugas genitales</p><div class="vx-price">$4,300 <small>por dosis</small></div><div class="vx-dose">9 a 14 años: 2 dosis · 15 años o más: 3 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20VPH%20%28Gardasil%209%29" onclick="trackEvent('vaccine_whatsapp','vph')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n a e"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Todas las edades</span></div>
+<h3>Tdap</h3><p class="vx-pro">Tétanos, difteria y tosferina</p><div class="vx-price">$1,300 <small>por dosis</small></div><div class="vx-dose">4 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Tdap" onclick="trackEvent('vaccine_whatsapp','tdap')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Niños</span></div>
+<h3>Triple Viral (SRP)</h3><p class="vx-pro">Sarampión, rubéola y parotiditis</p><div class="vx-price">$1,200 <small>por dosis</small></div><div class="vx-dose">2 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Triple%20Viral%20%28SRP%29" onclick="trackEvent('vaccine_whatsapp','srp')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Niños</span></div>
+<h3>Tetravalente Viral</h3><p class="vx-pro">Sarampión, rubéola, parotiditis y varicela</p><div class="vx-price">$2,700 <small>por dosis</small></div><div class="vx-dose">2 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Tetravalente%20Viral" onclick="trackEvent('vaccine_whatsapp','tetraviral')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Niños</span></div>
+<h3>Varicela</h3><p class="vx-pro"></p><div class="vx-price">$1,800 <small>por dosis</small></div><div class="vx-dose">2 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Varicela" onclick="trackEvent('vaccine_whatsapp','varicela')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="a"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><span class="vx-tag">Adultos 50+</span></div>
+<h3>Herpes Zóster (Shingrix)</h3><p class="vx-pro">Herpes zóster o culebrilla, y neuralgia posherpética</p><div class="vx-price">$3,900 <small>por dosis</small></div><div class="vx-dose">2 dosis · desde los 50 años</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Herpes%20Z%C3%B3ster%20%28Shingrix%29" onclick="trackEvent('vaccine_whatsapp','zoster')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n a v"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M17 7l3-3M19 9L9 19l-4 1 1-4L16 6zM9 11l4 4M6 18l-4 4"/></svg></div><span class="vx-tag">Adolescentes y adultos</span></div>
+<h3>Meningococo (Menactra)</h3><p class="vx-pro">Meningitis meningocócica</p><div class="vx-price">$3,300 <small>por dosis</small></div><div class="vx-dose">2 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Meningococo%20%28Menactra%29" onclick="trackEvent('vaccine_whatsapp','meningococo')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="a e"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg></div><span class="vx-tag">Embarazo y adultos mayores</span></div>
+<h3>VSR — embarazadas y adultos mayores</h3><p class="vx-pro">Virus Sincicial Respiratorio</p><div class="vx-price">$4,900 <small>por dosis</small></div><div class="vx-dose">1 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20VSR%20%E2%80%94%20embarazadas%20y%20adultos%20mayores" onclick="trackEvent('vaccine_whatsapp','vsro')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="n"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 000-7.78z"/></svg></div><span class="vx-tag">Recién nacidos</span></div>
+<h3>VSR — recién nacidos (nirsevimab)</h3><p class="vx-pro">Virus Sincicial Respiratorio</p><div class="vx-price">$11,500 <small>por dosis</small></div><div class="vx-dose">1 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20VSR%20%E2%80%94%20reci%C3%A9n%20nacidos%20%28nirsevimab%29" onclick="trackEvent('vaccine_whatsapp','vsr-rn')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="v"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div><span class="vx-tag">Viajeros</span></div>
+<h3>Fiebre Tifoidea</h3><p class="vx-pro"></p><div class="vx-price">$1,500 <small>por dosis</small></div><div class="vx-dose">1 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Fiebre%20Tifoidea" onclick="trackEvent('vaccine_whatsapp','tifoidea')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+<article class="vx reveal" data-c="v"><div class="vx-top"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg></div><span class="vx-tag">Viajeros</span></div>
+<h3>Fiebre Amarilla (Stamaril)</h3><p class="vx-pro">Fiebre amarilla</p><div class="vx-price">$3,200 <small>por dosis</small></div><div class="vx-dose">1 dosis</div>
+<a class="vx-btn" target="_blank" rel="noopener" href="https://wa.me/526563720554?text=Hola%2C%20me%20interesa%20la%20vacuna%3A%20Fiebre%20Amarilla%20%28Stamaril%29" onclick="trackEvent('vaccine_whatsapp','fiebre-amarilla')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Pedir por WhatsApp</a></article>
+</div>
+<p class="vx-more">¿No encuentras la vacuna que buscas? Manejamos otras vacunas bajo pedido. <a href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20vacunas" target="_blank" rel="noopener">Escríbenos por WhatsApp</a> o llama al 656-690-7705 y confirmamos disponibilidad y precio.</p>
+</div></section>
+
+<section class="sec" id="pasos"><div class="wrap">
+<div class="head reveal"><div class="eyebrow"><i></i>Cómo funciona</div><h2 class="h2">Cómo <em>funciona</em></h2><p>Las vacunas se surten sobre pedido para garantizar la cadena de frío y se aplican con cita en el horario de consulta del doctor.</p></div>
+<ol class="tsteps reveal">
+<li class="ts"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></div><span class="n">Paso 1</span><p><strong>Nos escribes.</strong> Por WhatsApp nos dices qué vacuna necesitas, para quién y su fecha de nacimiento. Te damos precio y esquema.</p></li>
+<li class="ts"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg></div><span class="n">Paso 2</span><p><strong>Confirmamos disponibilidad.</strong> Revisamos con el proveedor que tu vacuna esté disponible y te avisamos por el chat.</p></li>
+<li class="ts"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></div><span class="n">Paso 3</span><p><strong>Pagas el total.</strong> Con tarjeta (te mandamos una liga de pago segura) o por transferencia. Con el pago solicitamos tu vacuna.</p></li>
+<li class="ts"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><span class="n">Paso 4</span><p><strong>Agendamos tu cita.</strong> A partir del segundo día hábil después del pago, de lunes a viernes de 3 a 5 pm. El día de la aplicación ya no debes nada.</p></li>
+</ol>
+</div></section>
+
+<section class="sec w" id="lugar"><div class="wrap">
+<div class="head reveal"><div class="eyebrow"><i></i>Dónde</div><h2 class="h2">Horario y lugar de <em>aplicación</em></h2></div>
+<div class="placebox">
+<div class="card reveal"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Consultorio B</h3><p>Centro Médico de Especialidades, Unidad Sendero. Av. Francisco Villarreal Torres 2050, Plaza Sendero.</p></div>
+<div class="card reveal"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div><h3>Lunes a viernes, 3 a 5 pm</h3><p>Con cita. Por ahora las vacunas se aplican en el horario de consulta del doctor.</p></div>
+<div class="card reveal"><div class="ibox"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></div><h3>Agenda por WhatsApp</h3><p>Escríbenos por WhatsApp para confirmar disponibilidad y agendar. <a href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20vacunas" target="_blank" rel="noopener" style="color:var(--acc);font-weight:600">656 372 0554 →</a></p></div>
+</div>
+</div></section>
+
+<section class="sec" id="viajeros"><div class="wrap"><div class="trav reveal">
+<div><div class="eyebrow"><i></i>Vacunas para viajeros</div><h2 class="h2">Fiebre amarilla y <em>fiebre tifoidea</em></h2>
+<p>La vacuna de fiebre amarilla (Stamaril) se surte por pieza y requiere cita previa: confírmanos con anticipación cuántas dosis necesitas. Debe aplicarse <strong>al menos 10 días antes</strong> de tu viaje, porque la protección inicia a partir del día 10 y después dura muchos años. Si viajas a Sudamérica o África, revisa si tu destino exige el certificado internacional de vacunación.</p></div>
+<img src="/images/vacunas/viajeros.webp" alt="Pasaporte y cartilla de vacunación para viajeros" width="1200" height="675" loading="lazy">
+</div></div></section>
+
+<section class="sec w" id="faq"><div class="wrap">
+<div class="head c reveal"><div class="eyebrow"><i></i>Dudas</div><h2 class="h2">Preguntas <em>frecuentes</em></h2></div>
+<div class="faq reveal">
+<details><summary>¿Necesito cita para vacunarme?</summary><p>Sí. Por ahora las vacunas se aplican con cita en el horario de consulta del doctor, de lunes a viernes de 3 a 5 pm. La cita se agenda cuando ya está pagada la vacuna.</p></details>
+<details><summary>¿Por qué se paga antes?</summary><p>Las vacunas se surten sobre pedido para garantizar la cadena de frío y que no se pierdan dosis. Primero confirmamos que haya, después se paga el total y con eso se solicita tu vacuna.</p></details>
+<details><summary>¿El precio incluye la aplicación?</summary><p>Sí. Todos los precios son por dosis e incluyen la aplicación y el registro en tu cartilla.</p></details>
+<details><summary>¿Atienden niños y adultos?</summary><p>Sí. El Dr. Gómez Ponce es pediatra infectólogo y atiende ambos grupos.</p></details>
+<details><summary>¿Puedo pagar con tarjeta?</summary><p>Sí. Te mandamos una liga de pago segura por WhatsApp. También puedes pagar por transferencia.</p></details>
+<details><summary>¿Aplican la BCG del recién nacido?</summary><p>No. La BCG solo se aplica en el sector público (centros de salud e IMSS). La Hepatitis B del recién nacido sí la aplicamos aquí.</p></details>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="cta reveal"><div><div class="eyebrow"><i></i>Agenda tu vacuna</div><h2 class="h2">Escríbenos y te confirmamos <em>hoy mismo</em></h2><p>Atención por WhatsApp todos los días. Te respondemos con precio, esquema y disponibilidad.</p></div>
+<div class="row"><a href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20vacunas" target="_blank" rel="noopener" class="btn btn-wa" onclick="trackEvent('vaccine_whatsapp','cta')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Escribir por WhatsApp</a><a href="tel:+526566907705" class="btn btn-l">Llamar 656-690-7705</a></div></div></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<div class="foot-g">
+<div><a href="/" class="logo"><i></i>infectologia.org</a>
+<p>Consultorio B, Centro Médico de Especialidades Unidad Sendero<br>Av. Fco. Villarreal Torres No. 2050, Plaza Sendero, Cd. Juárez 32422</p>
+<p style="margin-top:10px">Lun-Vie: 3:00 PM - 5:00 PM</p>
+<div class="soc"><a href="https://www.instagram.com/drgomezponce" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/drgomezponce" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a><a href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20PrEP" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg></a></div></div>
+<div><h4>Pacientes</h4><ul><li><a href="/#consulta">Consulta</a></li><li><a href="/#vih">VIH y ETS</a></li><li><a href="/prep/">PrEP</a></li><li><a href="/#vacunas">Vacunas</a></li><li><a href="/#blog">Blog</a></li></ul></div>
+<div><h4>Servicios especiales</h4><ul><li><a href="/empresas/">Empresas / Maquiladoras</a></li><li><a href="/interconsultas/">Interconsulta hospitalaria</a></li></ul></div>
+<div><h4>Consultorio</h4><ul><li><a href="/#sobre">Sobre el Dr.</a></li><li><a href="/#contacto">Contacto</a></li><li><a href="mailto:info@infectologia.org">info@infectologia.org</a></li><li><a href="tel:+526566907705">(656) 690-7705</a></li><li><a href="/en/" hreflang="en">English</a></li></ul></div>
+</div>
+<div class="foot-b"><div>© 2026 Dr. Carlos Augusto Gómez Ponce · Infectología · Ciudad Juárez<br>Contacto: info@infectologia.org</div><div>CP. 7238054 · CE. 9507713 · CSE. 10407013<br>COFEPRIS: 2408022002A00066</div></div>
+</div></footer>
+<div class="sticky-cta" id="stickyCta"><a class="btn btn-wa" href="https://wa.me/526563720554?text=Hola%20Dr.%20Carlos%20G%C3%B3mez%2C%20encontr%C3%A9%20su%20sitio%20en%20Google%20y%20me%20gustar%C3%ADa%20agendar%20una%20cita" target="_blank" rel="noopener" onclick="trackEvent('whatsapp_click','sticky_cta')"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg>Agendar Cita por WhatsApp</a></div>
+<a href="https://wa.me/526563720554?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20PrEP" target="_blank" rel="noopener" class="wa-fab" aria-label="Escribir por WhatsApp"><svg class="ico-wa" aria-hidden="true"><use href="#i-wa"/></svg></a>
+<script>
+function trackEvent(a,l){if(typeof gtag!=='undefined')gtag('event',a,{event_category:'conversion',event_label:l||'general',value:1})}
+function toggleMobileNav(){var d=document.getElementById('drawer'),o=document.getElementById('mobileOverlay');var on=!d.classList.contains('open');d.classList.toggle('open',on);o.classList.toggle('open',on);document.body.style.overflow=on?'hidden':'';var b=document.querySelector('.burger');if(b)b.setAttribute('aria-expanded',on)}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var d=document.getElementById('drawer');if(d&&d.classList.contains('open'))toggleMobileNav();document.querySelectorAll('.dd.open').forEach(function(x){x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false')})}});
+(function(){var dd=document.querySelector('.dd');if(!dd)return;var b=dd.querySelector('button'),t;function set(on){dd.classList.toggle('open',on);b.setAttribute('aria-expanded',on)}
+var ht=0;b.addEventListener('click',function(e){e.stopPropagation();if(Date.now()-ht<600&&dd.classList.contains('open'))return;set(!dd.classList.contains('open'))});
+dd.addEventListener('mouseenter',function(){if(matchMedia('(hover:hover)').matches){clearTimeout(t);if(!dd.classList.contains('open'))ht=Date.now();set(true)}});dd.addEventListener('mouseleave',function(){if(matchMedia('(hover:hover)').matches){t=setTimeout(function(){set(false)},160)}});
+document.addEventListener('click',function(e){if(!dd.contains(e.target))set(false)})})();
+/* cintillo unico: boton para cerrar, recuerda en la sesion */
+(function(){['aviso-cierre','closure-notice','aviso-vacunas'].forEach(function(id){var el=document.getElementById(id);if(!el)return;var k='cint:'+el.textContent.trim().slice(0,80);try{if(sessionStorage.getItem(k)){el.classList.add('cint-off');return}}catch(e){}
+var x=document.createElement('button');x.className='cint-x';x.type='button';x.setAttribute('aria-label','Cerrar aviso');x.innerHTML='&times;';x.onclick=function(){el.classList.add('cint-off');try{sessionStorage.setItem(k,'1')}catch(e){}};el.appendChild(x)})})();
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href*="wa.me"]').forEach(function(l){l.addEventListener('click',function(){var s=this.closest('[id]');trackEvent('whatsapp_click',s?s.id:'general')})});document.querySelectorAll('a[href^="tel:"]').forEach(function(l){l.addEventListener('click',function(){trackEvent('phone_click','general')})});document.querySelectorAll('a[href*="hulivida"]').forEach(function(l){l.addEventListener('click',function(){trackEvent('booking_click','huli')})})});
+(function(){if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('visible')});return}var obs=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.06,rootMargin:'0px 0px -30px 0px'});document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el)})})();
+(function(){var p=new URLSearchParams(window.location.search);var a=p.has('gclid')||p.get('utm_source')==='google'||p.get('utm_medium')==='cpc';try{if(a)sessionStorage.setItem('gads_visitor','1');if(a||sessionStorage.getItem('gads_visitor')==='1'){var b=document.getElementById('stickyCta');if(b)b.classList.add('visible')}}catch(e){}})();
+</script>
+<script>
+(function(){var bs=document.querySelectorAll('.vfil button'),cs=document.querySelectorAll('.vx');
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.remove('on')});b.classList.add('on');var f=b.dataset.f;
+cs.forEach(function(c){c.hidden=!(f==='all'||c.dataset.c.split(' ').indexOf(f)>-1)})})})})();
+</script>
 </body>
 </html>
